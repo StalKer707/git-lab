@@ -1,0 +1,9 @@
+{
+  "name": "Demo",
+  "health": 57,
+  "max_health": 110,
+  "damage": 16,
+  "armor": 0.2,
+  "gold": 50,
+  "level": 1
+}
